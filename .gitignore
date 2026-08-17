@@ -1,0 +1,8 @@
+node_modules/
+*.log
+__pycache__/
+src/optimize.py
+.env
+.env.local
+.tmp/
+.dtc.npy
