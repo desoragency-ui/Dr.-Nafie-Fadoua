@@ -399,7 +399,6 @@ function render(t, base) {
         <span class="ba__handle" id="baHandle" aria-hidden="true">${ICON.drag}</span>
       </div>
     </div>
-    ${hasSim ? `<p class="ba__disc ba__disc--sim rv">${ICON.spark2}<strong>${t.results.simBadge} —</strong> ${t.results.simNote}</p>` : ''}
     <p class="ba__disc rv">${ICON.shield}${t.results.disclaimer}</p>
   </div>
 </section>
